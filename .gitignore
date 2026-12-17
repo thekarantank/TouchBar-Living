@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+Backups/
+Living Data/
+living-config.json
+*Frames/
+Pixel Cat/
+*.bttpreset
+ids.json
+sample-living
+.swift-cache/

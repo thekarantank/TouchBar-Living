@@ -1,0 +1,70 @@
+{
+  "notifications": true,
+  "categories": {
+    "power": true,
+    "battery": true,
+    "bluetooth": true,
+    "storage": true,
+    "network": true,
+    "screenshot": true,
+    "download": true,
+    "unlock": true,
+    "displays": true
+  },
+  "durations": {
+    "power": 3,
+    "battery": 4,
+    "notification": 3.5,
+    "taskResult": 4,
+    "egg": 4
+  },
+  "pet": true,
+  "petProgression": true,
+  "crossScenePets": true,
+  "petNames": {
+    "cat": "Pixel Cat",
+    "dog": "Pixel Dog"
+  },
+  "seasonal": true,
+  "rareEvents": true,
+  "rarity": {
+    "minActiveMinutes": 24,
+    "maxActiveMinutes": 52,
+    "common": 40,
+    "uncommon": 25,
+    "rare": 10,
+    "ultra": 3,
+    "legendary": 0.5
+  },
+  "birthday": "",
+  "diwaliDates": [
+    "2027-10-29"
+  ],
+  "timezone": "America/Toronto",
+  "greetingName": "Friend",
+  "aquarium": true,
+  "aquariumProgression": true,
+  "networkBubbles": true,
+  "fishNames": {},
+  "tasks": true,
+  "integrations": {
+    "download": true,
+    "finder": true,
+    "brew": true,
+    "docker": true,
+    "ollama": true,
+    "git": true,
+    "pip": true,
+    "npm": true,
+    "zip": true,
+    "video": true,
+    "convert": true,
+    "heic": true,
+    "compile": true
+  },
+  "batterySaver": true,
+  "sceneFPS": 4.5,
+  "overlayFPS": 4,
+  "preferredScene": "",
+  "sceneRotationMinutes": 10
+}

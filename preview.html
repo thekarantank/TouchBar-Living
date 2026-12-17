@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Touch Bar Living Preview</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#0b0f17;color:#eef4ff}
+main{max-width:900px;margin:12vh auto;padding:0 24px}h1{font-size:clamp(2rem,6vw,3.5rem);margin:0 0 .6rem}
+p{color:#a3b4cf;line-height:1.6}label{display:block;font-size:.9rem;margin-bottom:8px}
+select,button{padding:9px 14px;background:#161e2e;color:#eef4ff;border:1px solid #394764;border-radius:8px;font:inherit}
+select{max-width:100%}button{margin-left:8px}.strip{background:#000;border:1px solid #25324a;border-radius:12px;overflow:hidden;margin:28px 0 12px;padding:16px}
+img{display:block;width:100%;image-rendering:pixelated}small{color:#a3b4cf}
+</style>
+<main><h1>Touch Bar Living</h1><p>Preview the frames used on your Touch Bar. This preview runs locally and leaves discoveries untouched.</p>
+<label for="sequence">Animation</label><select id="sequence"></select><button id="pause" type="button">Pause</button>
+<div class="strip"><img id="frame" width="413" height="15" alt=""></div></main>
+<script>
+const sequences={"Aquarium · daytime": ["aquarium/0-0-3-0", 64], "Aquarium · night feeding": ["aquarium/3-1-feed-1", 16], "Pet · Cat": ["pets/cat-pet", 12], "Pet · Dog": ["pets/dog-ball", 12], "Notification · battery": ["icons/low", 12], "Notification · storage": ["icons/drive", 12], "Task · Docker": ["icons/docker", 12], "Task · Git": ["icons/git", 12], "Safe return": ["eggs/ufo", 16], "Maintenance robot": ["eggs/maintenance", 16], "Laser chase": ["eggs/laser", 16], "Portal visitor": ["eggs/portal", 16], "Meteor flyby": ["eggs/meteor", 16], "A shooting-star wish": ["eggs/wish", 16], "Buried treasure": ["eggs/treasure", 16], "Cat glitch": ["eggs/glitch", 16], "Pixel repairs": ["eggs/repair", 16], "Tiny builders": ["eggs/construction", 16], "After the storm": ["eggs/rainbow", 16], "Golden fish": ["eggs/gold", 16], "Hidden satellite": ["eggs/satellite", 16], "Unusual cargo": ["eggs/cargo", 16], "A tiny hello": ["eggs/wave", 16], "Valentine hearts": ["eggs/hearts", 16], "Snowfall": ["eggs/snow", 16], "Festive lights": ["eggs/festive", 16], "Halloween": ["eggs/halloween", 16], "Thanksgiving leaves": ["eggs/leaves", 16], "Canada Day": ["eggs/canada", 16], "Diwali lights": ["eggs/diwali", 16], "Birthday wishes": ["eggs/birthday", 16], "New Year's Eve": ["eggs/countdown", 16], "Happy New Year": ["eggs/newyear", 16], "Sunrise": ["eggs/dawn", 16], "Sunset": ["eggs/sunset", 16], "Midnight stars": ["eggs/midnight", 16], "Late-night snooze": ["eggs/sleep", 16], "Friday evening": ["eggs/friday", 16], "Weekend play": ["eggs/weekend", 16]};
+const menu=document.querySelector("#sequence");
+const image=document.querySelector("#frame");
+const button=document.querySelector("#pause");
+let frame=0, playing=!matchMedia("(prefers-reduced-motion: reduce)").matches;
+for(const name of Object.keys(sequences)) menu.append(new Option(name));
+function draw(){
+ const [folder,count]=sequences[menu.value]; image.alt=menu.value;
+ image.src="Living Frames/"+folder+"/"+frame%count+".png";
+}
+menu.addEventListener("change",()=>{frame=0;draw()});
+button.addEventListener("click",()=>{playing=!playing;button.textContent=playing?"Pause":"Play"});
+button.textContent=playing?"Pause":"Play";
+draw();setInterval(()=>{if(playing&&!document.hidden){frame++;draw()}},230);
+</script></html>
