@@ -1,38 +1,52 @@
-# Touch Bar Living
+# TouchBar Living
 
-I wanted to see what my Mac was doing without keeping Activity Monitor open. Then I added a cat that walks faster when the CPU gets busy.
+Live system readings, interactive pixel art, virtual pets, and app controls for the MacBook Touch Bar.
 
-Touch Bar Living puts CPU, memory pressure, battery, network traffic and free disk space beside a rotating strip of interactive pixel art. It runs on a MacBook Pro with a physical Touch Bar and [BetterTouchTool](https://folivora.ai/).
+[**Download the latest release**](https://github.com/thekarantank/TouchBar-Living/releases/latest) · [Development source](https://github.com/thekarantank/TouchBar-Living/tree/development)
 
-![Sixteen interactive scenes, from the steam train to the thunderstorm](scenes.png)
+![TouchBar Living dashboard, World Clock, pixel-art gallery and application controls](Preview.png)
 
-## Try it
+[Watch three of the scenes in motion](https://github.com/thekarantank/TouchBar-Living/releases/latest/download/Scene-Demo.gif).
 
-- **Tap the artwork** to feed the fish, launch a rocket or interact with the current scene.
-- **Double-tap** to shuffle. **Hold** to pin the scene past its ten-minute rotation.
-- **Hold Next Scene → Living** for pet care, aquarium settings, tasks and discoveries.
+## Install
 
-![Pet care, aquarium, system cards and seasonal artwork](living.png)
+1. Install [BetterTouchTool](https://folivora.ai/downloads/) and finish its normal permissions setup.
+2. Download **TouchBar-Living.bttpreset** from the release page and double-click it. Confirm the import and enable **TouchBar Living** if needed.
+3. If the dashboard is hidden, tap BetterTouchTool’s Control Strip icon. On the first launch, System Monitor shows progress as the bundled artwork unpacks. This took 37 seconds on the tested Mac.
 
-## Build on macOS
+Tested on an Apple Silicon MacBook Pro with a physical Touch Bar, macOS 15.8.3 and BetterTouchTool 6.1230. Compatible Intel MacBooks with a physical Touch Bar and the same macOS components are expected to work, pending hardware testing. The preset uses Ruby, Perl and JavaScript for Automation included in the tested macOS installation. There are no separate end-user build tools.
 
-This is a source release. You need BetterTouchTool, Apple Command Line Tools with Swift, Python 3.10+ and Node.js 22 or newer. Back up your BTT presets first. If you already have a BetterTouchTool Dashboard folder, keep it intact and review the paths before installing.
+If you used the earlier source install, disable **Touch Bar System Monitor** and **Touch Bar Context Controls** before activating the portable preset. If your original World Clock and Touch Bar swipes were installed separately in **Default**, disable only those duplicates. **Living → About → Import Old Data** can copy your old settings, pin and progression after a second confirmation tap.
 
-For a fresh installation, use the exact folder below. The preset builder writes the destination into the widget scripts.
+## Controls
 
-```bash
-git clone https://github.com/thekarantank/TouchBar-Living.git "$HOME/Documents/BetterTouchTool Dashboard" &&
-cd "$HOME/Documents/BetterTouchTool Dashboard" &&
-bash build.sh &&
-open "Touch Bar System Monitor.bttpreset"
-```
+| Input | Action |
+| --- | --- |
+| Clock icon | Open World Clock. Tap **Back** to return. |
+| Tap the artwork | Interact with a scene, feed fish, dismiss a card or cycle tasks. |
+| Double-tap the artwork | Pick a random scene. |
+| Hold the artwork | Pin or unpin the current scene. |
+| Tap **Next Scene** | Advance in the rotation. |
+| Hold **Next Scene** | Open the picker and **Living** menus. |
+| Hold Shift | Open controls for the active app. **More** shows extra controls. **Windows** opens tiling. |
+| Two- or three-finger swipe | Adjust volume or brightness, respectively. |
 
-Confirm the import in BetterTouchTool and enable the preset and Touch Bar support. Keep the folder in place. The build generates the sprites, compiles the Swift sampler, and creates a local settings file. Open `preview.html` after building to see the artwork in a browser.
+Six widgets show CPU, memory, battery, download, upload, and storage. World Clock includes seven time zones. Sixteen scenes rotate every ten visible minutes, from Train and Aquarium to Data Packets and Thunderstorm. Care for Pixel Cat and Pixel Dog, unlock the aquarium’s 12 species, and discover rare or seasonal effects.
 
-## What stays local
+## Configure and troubleshoot
 
-Edit `living-config.json` to change greetings, pet names, notification categories and rotation timing. Pet care, fish and discoveries persist in `Living Data/`. Both are excluded from Git. The preset contains the dashboard only. My personal World Clock page and global shortcuts are separate.
+Open **Living → Settings** for preferences or **Living → About → Data Folder** for clock zones, app controls and saved state. The setup uses sensible defaults. If it’s interrupted, choose **About → Repair**. If the Touch Bar is blank, check that BetterTouchTool’s native Touch Bar and the preset are enabled.
 
-Task cards track commands you explicitly start with the wrapper. Browser downloads and Finder transfers are not monitored automatically. Network alerts reflect the local route. Bluetooth detail varies by device.
+The preset reports the Mac’s network path. Native browser downloads, Finder transfers and Screenshot & Edit completion have no live event integration. Opt-in tasks use the [local task wrapper](https://github.com/thekarantank/TouchBar-Living/blob/development/PORTABLE-GUIDE.md). Available application controls vary with app menus. Physical Shift holds, Intel compatibility and app-specific shortcuts need additional hardware checks.
 
-See the [user guide](GUIDE.md) for commands, settings and event limitations. To uninstall, disable or remove the **Touch Bar System Monitor** preset in BTT before moving the folder. Keep a copy of your local settings and Living Data if you want to restore progress.
+## Update and uninstall
+
+**Living → About → Check for Updates** opens GitHub Releases. Import a newer preset and replace the previous portable copy when prompted. Preferences and progression are kept separately.
+
+Disable or delete **TouchBar Living** in BetterTouchTool to stop using it. In Finder, move **Resources** and **Cache** out of `~/Library/Application Support/TouchBar-Living/` to reclaim space. Keep **Configuration** and **State** to use your progress again. See the [portable guide](https://github.com/thekarantank/TouchBar-Living/blob/development/PORTABLE-GUIDE.md) for migration and rollback.
+
+## Privacy and credits
+
+Setup uses the downloaded file and operates offline. The preset ships no compiled third-party executable and keeps settings and progression on the Mac. It stores no keystrokes, messages, document contents, or terminal history.
+
+Created by **Karan Tank** for [BetterTouchTool](https://folivora.ai/).
