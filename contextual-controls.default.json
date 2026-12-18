@@ -1,0 +1,2627 @@
+{
+  "enabled": true,
+  "modifier": "shift",
+  "side": "both",
+  "delayMs": 250,
+  "suppressWhileTyping": true,
+  "exclusions": [
+    "com.hegenberg.BetterTouchTool",
+    "com.apple.loginwindow"
+  ],
+  "fallback": "global",
+  "windowManagement": true,
+  "profiles": {
+    "global": {
+      "name": "Controls",
+      "icon": "command",
+      "accent": "191, 206, 228, 255",
+      "buttons": [
+        [
+          "Mission",
+          "rectangle.3.group",
+          {
+            "btt": 5
+          }
+        ],
+        [
+          "Desktop",
+          "desktopcomputer",
+          {
+            "btt": 45
+          }
+        ],
+        [
+          "Clipboard",
+          "clipboard",
+          {
+            "btt": 203
+          }
+        ],
+        [
+          "Screenshot",
+          "camera",
+          {
+            "btt": 171
+          }
+        ],
+        [
+          "Lock Mac",
+          "lock",
+          {
+            "btt": 158
+          }
+        ],
+        [
+          "Dark Mode",
+          "moon",
+          {
+            "btt": 197
+          },
+          {
+            "toggle": "darkmode_active"
+          }
+        ],
+        [
+          "Focus",
+          "moon.haze",
+          {
+            "btt": 200
+          },
+          {
+            "toggle": "SystemDoNotDisturbState"
+          }
+        ],
+        [
+          "Stay Awake",
+          "cup.and.saucer",
+          {
+            "btt": 889,
+            "data": {
+              "BTTAdditionalActionData": {
+                "BTTKeepAwakeMode": 0,
+                "BTTKeepAwakeDurationMinutes": 60
+              }
+            }
+          },
+          {
+            "toggle": "keep_awake_active"
+          }
+        ],
+        [
+          "AirDrop",
+          "airplay.audio",
+          {
+            "open": "airdrop"
+          }
+        ],
+        [
+          "Downloads",
+          "arrow.down.circle",
+          {
+            "open": "downloads"
+          }
+        ],
+        [
+          "Terminal",
+          "terminal",
+          {
+            "btt": 49,
+            "data": {
+              "BTTLaunchPath": "com.apple.Terminal"
+            }
+          }
+        ],
+        [
+          "Activity",
+          "waveform.path",
+          {
+            "btt": 49,
+            "data": {
+              "BTTLaunchPath": "com.apple.ActivityMonitor"
+            }
+          }
+        ]
+      ]
+    },
+    "com.brave.Browser": {
+      "name": "Brave",
+      "icon": "globe",
+      "accent": "255, 170, 120, 255",
+      "buttons": [
+        [
+          "New Tab",
+          "plus.square",
+          {
+            "key": "cmd+t"
+          }
+        ],
+        [
+          "Reopen Tab",
+          "arrow.uturn.backward",
+          {
+            "key": "cmd+shift+t"
+          }
+        ],
+        [
+          "Close Tab",
+          "xmark",
+          {
+            "key": "cmd+w"
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "key": "ctrl+shift+tab"
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "key": "ctrl+tab"
+          }
+        ],
+        [
+          "Reload",
+          "arrow.clockwise",
+          {
+            "key": "cmd+r"
+          }
+        ],
+        [
+          "Hard Reload",
+          "arrow.trianglehead.clockwise",
+          {
+            "key": "cmd+shift+r"
+          }
+        ],
+        [
+          "Copy URL",
+          "link",
+          {
+            "copyURL": true
+          }
+        ],
+        [
+          "Bookmark",
+          "bookmark",
+          {
+            "key": "cmd+d"
+          }
+        ],
+        [
+          "Downloads",
+          "arrow.down.circle",
+          {
+            "key": "cmd+shift+j"
+          }
+        ],
+        [
+          "Reset Zoom",
+          "1.magnifyingglass",
+          {
+            "key": "cmd+0"
+          }
+        ],
+        [
+          "DevTools",
+          "hammer",
+          {
+            "key": "cmd+option+i"
+          }
+        ]
+      ]
+    },
+    "com.google.Chrome": {
+      "name": "Chrome",
+      "icon": "globe",
+      "accent": "132, 197, 255, 255",
+      "buttons": [
+        [
+          "New Tab",
+          "plus.square",
+          {
+            "key": "cmd+t"
+          }
+        ],
+        [
+          "Reopen Tab",
+          "arrow.uturn.backward",
+          {
+            "key": "cmd+shift+t"
+          }
+        ],
+        [
+          "Close Tab",
+          "xmark",
+          {
+            "key": "cmd+w"
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "key": "ctrl+shift+tab"
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "key": "ctrl+tab"
+          }
+        ],
+        [
+          "Reload",
+          "arrow.clockwise",
+          {
+            "key": "cmd+r"
+          }
+        ],
+        [
+          "Hard Reload",
+          "arrow.trianglehead.clockwise",
+          {
+            "key": "cmd+shift+r"
+          }
+        ],
+        [
+          "Copy URL",
+          "link",
+          {
+            "copyURL": true
+          }
+        ],
+        [
+          "Bookmark",
+          "bookmark",
+          {
+            "key": "cmd+d"
+          }
+        ],
+        [
+          "Downloads",
+          "arrow.down.circle",
+          {
+            "key": "cmd+shift+j"
+          }
+        ],
+        [
+          "Reset Zoom",
+          "1.magnifyingglass",
+          {
+            "key": "cmd+0"
+          }
+        ],
+        [
+          "DevTools",
+          "hammer",
+          {
+            "key": "cmd+option+i"
+          }
+        ]
+      ]
+    },
+    "com.apple.Safari": {
+      "name": "Safari",
+      "icon": "safari",
+      "accent": "119, 218, 236, 255",
+      "buttons": [
+        [
+          "New Tab",
+          "plus.square",
+          {
+            "key": "cmd+t"
+          }
+        ],
+        [
+          "Reopen Tab",
+          "arrow.uturn.backward",
+          {
+            "key": "cmd+shift+t"
+          }
+        ],
+        [
+          "Close Tab",
+          "xmark",
+          {
+            "key": "cmd+w"
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "key": "ctrl+shift+tab"
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "key": "ctrl+tab"
+          }
+        ],
+        [
+          "Reload",
+          "arrow.clockwise",
+          {
+            "key": "cmd+r"
+          }
+        ],
+        [
+          "Hard Reload",
+          "arrow.trianglehead.clockwise",
+          {
+            "key": "cmd+option+r"
+          }
+        ],
+        [
+          "Copy URL",
+          "link",
+          {
+            "copyURL": true
+          }
+        ],
+        [
+          "Bookmark",
+          "bookmark",
+          {
+            "key": "cmd+d"
+          }
+        ],
+        [
+          "Downloads",
+          "arrow.down.circle",
+          {
+            "key": "cmd+option+l"
+          }
+        ],
+        [
+          "Reset Zoom",
+          "1.magnifyingglass",
+          {
+            "key": "cmd+0"
+          }
+        ],
+        [
+          "Inspector",
+          "hammer",
+          {
+            "menu": [
+              "Develop;Show Web Inspector",
+              "Develop;Connect Web Inspector"
+            ]
+          }
+        ]
+      ]
+    },
+    "com.apple.finder": {
+      "name": "Finder",
+      "icon": "folder",
+      "accent": "132, 197, 255, 255",
+      "buttons": [
+        [
+          "New Window",
+          "macwindow",
+          {
+            "key": "cmd+n"
+          }
+        ],
+        [
+          "New Folder",
+          "folder.badge.plus",
+          {
+            "key": "cmd+shift+n"
+          }
+        ],
+        [
+          "Copy Path",
+          "link",
+          {
+            "key": "cmd+option+c"
+          },
+          {
+            "requiresMenu": [
+              "Edit;Copy"
+            ]
+          }
+        ],
+        [
+          "Quick Look",
+          "eye",
+          {
+            "key": "space"
+          },
+          {
+            "requiresMenu": [
+              "Edit;Copy"
+            ]
+          }
+        ],
+        [
+          "Get Info",
+          "info.circle",
+          {
+            "menu": [
+              "File;Get Info",
+              "File;Get Info…"
+            ]
+          }
+        ],
+        [
+          "Hidden Files",
+          "eye.slash",
+          {
+            "key": "cmd+shift+."
+          }
+        ],
+        [
+          "Compress",
+          "archivebox",
+          {
+            "menu": [
+              "File;Compress",
+              "File;Compress Selected Items"
+            ],
+            "prefix": true
+          }
+        ],
+        [
+          "AirDrop",
+          "airplay.audio",
+          {
+            "menu": [
+              "Go;AirDrop"
+            ]
+          }
+        ],
+        [
+          "Terminal Here",
+          "terminal",
+          {
+            "menu": [
+              "Finder;Services;New Terminal at Folder",
+              "Finder;Services;New Terminal Tab at Folder"
+            ]
+          }
+        ],
+        [
+          "Downloads",
+          "arrow.down.circle",
+          {
+            "key": "cmd+option+l"
+          }
+        ],
+        [
+          "Applications",
+          "square.grid.2x2",
+          {
+            "key": "cmd+shift+a"
+          }
+        ],
+        [
+          "Home",
+          "house",
+          {
+            "key": "cmd+shift+h"
+          }
+        ]
+      ]
+    },
+    "com.microsoft.VSCode": {
+      "name": "VS Code",
+      "icon": "chevron.left.forwardslash.chevron.right",
+      "accent": "132, 197, 255, 255",
+      "buttons": [
+        [
+          "Palette",
+          "terminal",
+          {
+            "key": "cmd+shift+p"
+          }
+        ],
+        [
+          "Terminal",
+          "terminal",
+          {
+            "key": "ctrl+`"
+          }
+        ],
+        [
+          "Quick Open",
+          "magnifyingglass",
+          {
+            "key": "cmd+p"
+          }
+        ],
+        [
+          "Format",
+          "text.alignleft",
+          {
+            "key": "shift+option+f"
+          }
+        ],
+        [
+          "Find in Files",
+          "doc.text.magnifyingglass",
+          {
+            "key": "cmd+shift+f"
+          }
+        ],
+        [
+          "Sidebar",
+          "sidebar.left",
+          {
+            "key": "cmd+b"
+          }
+        ],
+        [
+          "Split Editor",
+          "rectangle.split.2x1",
+          {
+            "key": "cmd+\\"
+          }
+        ],
+        [
+          "Source Ctrl",
+          "point.3.connected.trianglepath.dotted",
+          {
+            "key": "ctrl+shift+g"
+          }
+        ],
+        [
+          "Save All",
+          "tray.and.arrow.down",
+          {
+            "key": "cmd+option+s"
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "key": "cmd+shift+["
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "key": "cmd+shift+]"
+          }
+        ],
+        [
+          "Markdown",
+          "doc.richtext",
+          {
+            "key": "cmd+shift+v"
+          },
+          {
+            "markdown": true
+          }
+        ]
+      ]
+    },
+    "com.apple.Terminal": {
+      "name": "Terminal",
+      "icon": "terminal",
+      "accent": "122, 225, 163, 255",
+      "buttons": [
+        [
+          "New Tab",
+          "plus.square",
+          {
+            "key": "cmd+t"
+          }
+        ],
+        [
+          "New Window",
+          "macwindow",
+          {
+            "key": "cmd+n"
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "key": "ctrl+shift+tab"
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "key": "ctrl+tab"
+          }
+        ],
+        [
+          "Clear Screen",
+          "rectangle.and.pencil.and.ellipsis",
+          {
+            "key": "cmd+k"
+          }
+        ],
+        [
+          "Search",
+          "magnifyingglass",
+          {
+            "key": "cmd+f"
+          }
+        ],
+        [
+          "Split Pane",
+          "rectangle.split.1x2",
+          {
+            "key": "cmd+d"
+          }
+        ],
+        [
+          "Larger Text",
+          "textformat.size.larger",
+          {
+            "key": "cmd+="
+          }
+        ],
+        [
+          "Smaller Text",
+          "textformat.size.smaller",
+          {
+            "key": "cmd+-"
+          }
+        ],
+        [
+          "Default Size",
+          "textformat.size",
+          {
+            "key": "cmd+0"
+          }
+        ],
+        [
+          "Copy",
+          "document.on.document",
+          {
+            "key": "cmd+c"
+          },
+          {
+            "requiresMenu": [
+              "Edit;Copy"
+            ]
+          }
+        ]
+      ]
+    },
+    "com.googlecode.iterm2": {
+      "name": "iTerm2",
+      "icon": "terminal",
+      "accent": "122, 225, 163, 255",
+      "buttons": [
+        [
+          "New Tab",
+          "plus.square",
+          {
+            "key": "cmd+t"
+          }
+        ],
+        [
+          "New Window",
+          "macwindow",
+          {
+            "key": "cmd+n"
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "key": "cmd+shift+["
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "key": "cmd+shift+]"
+          }
+        ],
+        [
+          "Clear Screen",
+          "rectangle.and.pencil.and.ellipsis",
+          {
+            "key": "cmd+k"
+          }
+        ],
+        [
+          "Search",
+          "magnifyingglass",
+          {
+            "key": "cmd+f"
+          }
+        ],
+        [
+          "Split Across",
+          "rectangle.split.1x2",
+          {
+            "key": "cmd+shift+d"
+          }
+        ],
+        [
+          "Split Down",
+          "rectangle.split.2x1",
+          {
+            "key": "cmd+d"
+          }
+        ],
+        [
+          "Larger Text",
+          "textformat.size.larger",
+          {
+            "key": "cmd+="
+          }
+        ],
+        [
+          "Smaller Text",
+          "textformat.size.smaller",
+          {
+            "key": "cmd+-"
+          }
+        ],
+        [
+          "Default Size",
+          "textformat.size",
+          {
+            "key": "cmd+0"
+          }
+        ],
+        [
+          "Copy",
+          "document.on.document",
+          {
+            "key": "cmd+c"
+          },
+          {
+            "requiresMenu": [
+              "Edit;Copy"
+            ]
+          }
+        ]
+      ],
+      "template": true
+    },
+    "com.vmware.fusion": {
+      "name": "VMware Fusion",
+      "icon": "rectangle.on.rectangle",
+      "accent": "255, 170, 120, 255",
+      "buttons": [
+        [
+          "VM Library",
+          "square.stack",
+          {
+            "menu": [
+              "Window;Virtual Machine Library",
+              "Window;Virtual Machines"
+            ]
+          }
+        ],
+        [
+          "Full Screen",
+          "arrow.up.left.and.arrow.down.right",
+          {
+            "menu": [
+              "View;Full Screen",
+              "View;Enter Full Screen",
+              "View;Exit Full Screen"
+            ]
+          }
+        ],
+        [
+          "Send Ctrl Alt Del",
+          "keyboard",
+          {
+            "menu": [
+              "Virtual Machine;Send Ctrl-Alt-Del",
+              "Virtual Machine;Send Ctrl+Alt+Delete",
+              "Virtual Machine;Send Key;Ctrl-Alt-Del"
+            ],
+            "confirm": true
+          }
+        ],
+        [
+          "VM Settings",
+          "gearshape",
+          {
+            "menu": [
+              "Virtual Machine;Settings…",
+              "Virtual Machine;Settings...",
+              "Virtual Machine;Settings"
+            ]
+          }
+        ],
+        [
+          "VM Info",
+          "info.circle",
+          {
+            "menu": [
+              "Virtual Machine;Get Info",
+              "Virtual Machine;Show Information"
+            ]
+          }
+        ],
+        [
+          "Snapshots",
+          "clock.arrow.circlepath",
+          {
+            "menu": [
+              "Virtual Machine;Snapshots",
+              "Virtual Machine;Snapshot Manager",
+              "Virtual Machine;Show Snapshots"
+            ]
+          }
+        ],
+        [
+          "Display Scale",
+          "arrow.up.left.and.arrow.down.right",
+          {
+            "menu": [
+              "View;Stretch the Virtual Machine in the Window",
+              "View;Scale to Fit"
+            ]
+          }
+        ],
+        [
+          "Release Input",
+          "cursorarrow.slash",
+          {
+            "menu": [
+              "Virtual Machine;Release Keyboard and Mouse",
+              "Virtual Machine;Ungrab Keyboard and Mouse"
+            ]
+          }
+        ]
+      ]
+    },
+    "md.obsidian": {
+      "name": "Obsidian",
+      "icon": "rhombus",
+      "accent": "195, 160, 255, 255",
+      "buttons": [
+        [
+          "New Note",
+          "square.and.pencil",
+          {
+            "menu": [
+              "File;New note",
+              "File;New Note"
+            ]
+          }
+        ],
+        [
+          "Quick Switch",
+          "magnifyingglass",
+          {
+            "menu": [
+              "View;Quick switcher",
+              "View;Open quick switcher"
+            ]
+          }
+        ],
+        [
+          "Daily Note",
+          "calendar",
+          {
+            "menu": [
+              "File;Open today’s daily note",
+              "File;Open today's daily note"
+            ]
+          }
+        ],
+        [
+          "Palette",
+          "terminal",
+          {
+            "menu": [
+              "View;Command palette",
+              "View;Open command palette"
+            ]
+          }
+        ],
+        [
+          "Search",
+          "magnifyingglass",
+          {
+            "menu": [
+              "Edit;Search",
+              "View;Search"
+            ]
+          }
+        ],
+        [
+          "Graph",
+          "point.3.connected.trianglepath.dotted",
+          {
+            "menu": [
+              "View;Graph view",
+              "View;Open graph view"
+            ]
+          }
+        ],
+        [
+          "Reading View",
+          "book",
+          {
+            "menu": [
+              "View;Toggle reading view",
+              "View;Reading view"
+            ]
+          }
+        ],
+        [
+          "Left Sidebar",
+          "sidebar.left",
+          {
+            "menu": [
+              "View;Toggle left sidebar",
+              "View;Show Left Sidebar",
+              "View;Hide Left Sidebar"
+            ]
+          }
+        ],
+        [
+          "Right Sidebar",
+          "sidebar.right",
+          {
+            "menu": [
+              "View;Toggle right sidebar",
+              "View;Show Right Sidebar",
+              "View;Hide Right Sidebar"
+            ]
+          }
+        ],
+        [
+          "Insert Link",
+          "link",
+          {
+            "menu": [
+              "Edit;Insert link",
+              "Edit;Insert Markdown link"
+            ]
+          }
+        ],
+        [
+          "Code Block",
+          "chevron.left.forwardslash.chevron.right",
+          {
+            "menu": [
+              "Edit;Insert code block"
+            ]
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "menu": [
+              "View;Go back",
+              "History;Go Back"
+            ]
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "menu": [
+              "View;Go forward",
+              "History;Go Forward"
+            ]
+          }
+        ]
+      ]
+    },
+    "com.openai.chat": {
+      "name": "ChatGPT",
+      "icon": "bubble.left.and.bubble.right",
+      "accent": "191, 206, 228, 255",
+      "buttons": [
+        [
+          "New Chat",
+          "square.and.pencil",
+          {
+            "key": "cmd+n"
+          }
+        ],
+        [
+          "Search Chats",
+          "magnifyingglass",
+          {
+            "menu": [
+              "Edit;Search Chats",
+              "View;Search Chats",
+              "History;Search Chats"
+            ]
+          }
+        ],
+        [
+          "Sidebar",
+          "sidebar.left",
+          {
+            "key": "cmd+b"
+          }
+        ],
+        [
+          "Focus Prompt",
+          "text.cursor",
+          {
+            "menu": [
+              "View;Focus Prompt",
+              "Chat;Focus prompt",
+              "Edit;Focus Composer"
+            ]
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "key": "ctrl+shift+tab"
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "key": "ctrl+tab"
+          }
+        ],
+        [
+          "Open Project",
+          "folder",
+          {
+            "key": "cmd+option+shift+o"
+          }
+        ],
+        [
+          "Stop",
+          "stop.circle",
+          {
+            "menu": [
+              "Chat;Stop Generating",
+              "Run;Stop",
+              "Conversation;Stop"
+            ]
+          }
+        ],
+        [
+          "Attach File",
+          "paperclip",
+          {
+            "menu": [
+              "File;Attach File…",
+              "File;Attach File",
+              "Chat;Attach File"
+            ]
+          }
+        ]
+      ],
+      "template": true
+    },
+    "com.openai.codex": {
+      "name": "ChatGPT / Codex",
+      "icon": "chevron.left.forwardslash.chevron.right",
+      "accent": "191, 206, 228, 255",
+      "buttons": [
+        [
+          "New Chat",
+          "square.and.pencil",
+          {
+            "key": "cmd+n"
+          }
+        ],
+        [
+          "Search Threads",
+          "magnifyingglass",
+          {
+            "menu": [
+              "Edit;Search Threads",
+              "View;Search Threads",
+              "View;Search Chats"
+            ]
+          }
+        ],
+        [
+          "Sidebar",
+          "sidebar.left",
+          {
+            "key": "cmd+b"
+          }
+        ],
+        [
+          "Focus Prompt",
+          "text.cursor",
+          {
+            "menu": [
+              "View;Focus Prompt",
+              "Chat;Focus prompt",
+              "Edit;Focus Composer"
+            ]
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "key": "ctrl+shift+tab"
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "key": "ctrl+tab"
+          }
+        ],
+        [
+          "Open Project",
+          "folder",
+          {
+            "key": "cmd+option+shift+o"
+          }
+        ],
+        [
+          "Stop",
+          "stop.circle",
+          {
+            "menu": [
+              "Chat;Stop Generating",
+              "Run;Stop",
+              "Conversation;Stop"
+            ]
+          }
+        ],
+        [
+          "Attach File",
+          "paperclip",
+          {
+            "menu": [
+              "File;Attach File…",
+              "File;Attach File",
+              "Chat;Attach File"
+            ]
+          }
+        ]
+      ]
+    },
+    "net.whatsapp.WhatsApp": {
+      "name": "WhatsApp",
+      "icon": "message",
+      "accent": "122, 225, 163, 255",
+      "buttons": [
+        [
+          "New Chat",
+          "square.and.pencil",
+          {
+            "menu": [
+              "File;New Chat",
+              "Chat;New Chat"
+            ]
+          }
+        ],
+        [
+          "Find Chats",
+          "magnifyingglass",
+          {
+            "menu": [
+              "Edit;Find Chats",
+              "Edit;Search Chats"
+            ]
+          }
+        ],
+        [
+          "Find in Chat",
+          "text.magnifyingglass",
+          {
+            "menu": [
+              "Edit;Search in Chat",
+              "Chat;Search in Chat"
+            ]
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "menu": [
+              "Chat;Previous Chat",
+              "Window;Previous Chat"
+            ]
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "menu": [
+              "Chat;Next Chat",
+              "Window;Next Chat"
+            ]
+          }
+        ],
+        [
+          "Emoji",
+          "face.smiling",
+          {
+            "key": "ctrl+cmd+space"
+          }
+        ],
+        [
+          "Attach File",
+          "paperclip",
+          {
+            "menu": [
+              "Chat;Attach File…",
+              "Chat;Attach File"
+            ]
+          }
+        ],
+        [
+          "Chat Info",
+          "info.circle",
+          {
+            "menu": [
+              "Chat;Contact Info",
+              "Chat;Group Info",
+              "Chat;Conversation Info"
+            ]
+          }
+        ],
+        [
+          "Mark Unread",
+          "envelope.badge",
+          {
+            "menu": [
+              "Chat;Mark as Unread",
+              "Chat;Mark Unread"
+            ]
+          }
+        ]
+      ]
+    },
+    "com.microsoft.teams2": {
+      "name": "Teams",
+      "icon": "person.2",
+      "accent": "195, 160, 255, 255",
+      "buttons": [
+        [
+          "Microphone",
+          "mic",
+          {
+            "variants": [
+              {
+                "label": "Unmute",
+                "icon": "mic.slash",
+                "menu": [
+                  "Meeting;Unmute Audio",
+                  "Meeting;Unmute Microphone",
+                  "Meeting;Unmute Myself"
+                ],
+                "active": true
+              },
+              {
+                "label": "Mute",
+                "icon": "mic",
+                "menu": [
+                  "Meeting;Mute Audio",
+                  "Meeting;Mute Microphone",
+                  "Meeting;Mute Myself"
+                ],
+                "active": false
+              }
+            ],
+            "fallback": {
+              "key": "cmd+shift+m"
+            }
+          }
+        ],
+        [
+          "Camera",
+          "video",
+          {
+            "variants": [
+              {
+                "label": "Start Camera",
+                "icon": "video.slash",
+                "menu": [
+                  "Meeting;Start Video",
+                  "Meeting;Turn Camera On"
+                ],
+                "active": false
+              },
+              {
+                "label": "Stop Camera",
+                "icon": "video",
+                "menu": [
+                  "Meeting;Stop Video",
+                  "Meeting;Turn Camera Off"
+                ],
+                "active": true
+              }
+            ],
+            "fallback": {
+              "key": "cmd+shift+o"
+            }
+          }
+        ],
+        [
+          "Raise Hand",
+          "hand.raised",
+          {
+            "key": "cmd+shift+k"
+          }
+        ],
+        [
+          "Chat",
+          "message",
+          {
+            "menu": [
+              "Meeting;Show Chat",
+              "Meeting;Open Chat"
+            ]
+          }
+        ],
+        [
+          "Participants",
+          "person.2",
+          {
+            "menu": [
+              "Meeting;Show Participants",
+              "Meeting;Participants"
+            ]
+          }
+        ],
+        [
+          "Share Picker",
+          "rectangle.on.rectangle",
+          {
+            "menu": [
+              "Meeting;Share Screen…",
+              "Meeting;Share Screen...",
+              "Meeting;Share Content…"
+            ]
+          }
+        ],
+        [
+          "Full Screen",
+          "arrow.up.left.and.arrow.down.right",
+          {
+            "menu": [
+              "View;Enter Full Screen",
+              "View;Exit Full Screen"
+            ]
+          }
+        ],
+        [
+          "Meeting Info",
+          "info.circle",
+          {
+            "menu": [
+              "Meeting;Meeting Information",
+              "Meeting;Show Meeting Information"
+            ]
+          }
+        ],
+        [
+          "Leave Meeting",
+          "rectangle.portrait.and.arrow.right",
+          {
+            "menu": [
+              "Meeting;Leave Meeting",
+              "Meeting;Leave Meeting…"
+            ],
+            "confirm": true
+          }
+        ]
+      ],
+      "template": true
+    },
+    "com.microsoft.teams": "com.microsoft.teams2",
+    "us.zoom.xos": {
+      "name": "Zoom",
+      "icon": "video",
+      "accent": "132, 197, 255, 255",
+      "buttons": [
+        [
+          "Microphone",
+          "mic",
+          {
+            "variants": [
+              {
+                "label": "Unmute",
+                "icon": "mic.slash",
+                "menu": [
+                  "Meeting;Unmute Audio",
+                  "Meeting;Unmute Microphone",
+                  "Meeting;Unmute Myself"
+                ],
+                "active": true
+              },
+              {
+                "label": "Mute",
+                "icon": "mic",
+                "menu": [
+                  "Meeting;Mute Audio",
+                  "Meeting;Mute Microphone",
+                  "Meeting;Mute Myself"
+                ],
+                "active": false
+              }
+            ],
+            "fallback": {
+              "key": "cmd+shift+a"
+            }
+          }
+        ],
+        [
+          "Camera",
+          "video",
+          {
+            "variants": [
+              {
+                "label": "Start Camera",
+                "icon": "video.slash",
+                "menu": [
+                  "Meeting;Start Video",
+                  "Meeting;Turn Camera On"
+                ],
+                "active": false
+              },
+              {
+                "label": "Stop Camera",
+                "icon": "video",
+                "menu": [
+                  "Meeting;Stop Video",
+                  "Meeting;Turn Camera Off"
+                ],
+                "active": true
+              }
+            ],
+            "fallback": {
+              "key": "cmd+shift+v"
+            }
+          }
+        ],
+        [
+          "Raise Hand",
+          "hand.raised",
+          {
+            "key": "option+y"
+          }
+        ],
+        [
+          "Chat",
+          "message",
+          {
+            "key": "cmd+shift+h"
+          }
+        ],
+        [
+          "Participants",
+          "person.2",
+          {
+            "key": "cmd+u"
+          }
+        ],
+        [
+          "Share Picker",
+          "rectangle.on.rectangle",
+          {
+            "menu": [
+              "Meeting;Share Screen…",
+              "Meeting;Share Screen...",
+              "Meeting;Share Content…"
+            ]
+          }
+        ],
+        [
+          "Full Screen",
+          "arrow.up.left.and.arrow.down.right",
+          {
+            "menu": [
+              "View;Enter Full Screen",
+              "View;Exit Full Screen"
+            ]
+          }
+        ],
+        [
+          "Meeting Info",
+          "info.circle",
+          {
+            "menu": [
+              "Meeting;Meeting Information",
+              "Meeting;Show Meeting Information"
+            ]
+          }
+        ],
+        [
+          "Leave Meeting",
+          "rectangle.portrait.and.arrow.right",
+          {
+            "menu": [
+              "Meeting;Leave Meeting",
+              "Meeting;Leave Meeting…"
+            ],
+            "confirm": true
+          }
+        ]
+      ],
+      "template": true
+    },
+    "com.microsoft.Outlook": {
+      "name": "Outlook",
+      "icon": "envelope",
+      "accent": "132, 197, 255, 255",
+      "buttons": [
+        [
+          "Compose",
+          "square.and.pencil",
+          {
+            "key": "cmd+n"
+          }
+        ],
+        [
+          "Reply",
+          "arrowshape.turn.up.left",
+          {
+            "key": "cmd+r"
+          }
+        ],
+        [
+          "Reply All",
+          "arrowshape.turn.up.left.2",
+          {
+            "key": "cmd+shift+r"
+          }
+        ],
+        [
+          "Forward",
+          "arrowshape.turn.up.right",
+          {
+            "key": "cmd+j"
+          }
+        ],
+        [
+          "Archive",
+          "archivebox",
+          {
+            "menu": [
+              "Message;Archive",
+              "Message;Move to Archive Folder"
+            ]
+          }
+        ],
+        [
+          "Read/Unread",
+          "envelope.badge",
+          {
+            "menu": [
+              "Message;Mark as Read",
+              "Message;Mark as Unread",
+              "Message;Mark;As Read",
+              "Message;Mark;As Unread"
+            ]
+          }
+        ],
+        [
+          "Search",
+          "magnifyingglass",
+          {
+            "key": "option+cmd+f"
+          }
+        ],
+        [
+          "Flag",
+          "flag",
+          {
+            "menu": [
+              "Message;Flag",
+              "Message;Flag;Red",
+              "Message;Follow Up;Flag for Follow Up"
+            ]
+          }
+        ],
+        [
+          "Calendar",
+          "calendar",
+          {
+            "key": "cmd+2"
+          }
+        ],
+        [
+          "Refresh",
+          "arrow.clockwise",
+          {
+            "key": "cmd+k"
+          }
+        ]
+      ],
+      "template": true
+    },
+    "com.apple.mail": {
+      "name": "Mail",
+      "icon": "envelope",
+      "accent": "132, 197, 255, 255",
+      "buttons": [
+        [
+          "Compose",
+          "square.and.pencil",
+          {
+            "key": "cmd+n"
+          }
+        ],
+        [
+          "Reply",
+          "arrowshape.turn.up.left",
+          {
+            "key": "cmd+r"
+          }
+        ],
+        [
+          "Reply All",
+          "arrowshape.turn.up.left.2",
+          {
+            "key": "cmd+shift+r"
+          }
+        ],
+        [
+          "Forward",
+          "arrowshape.turn.up.right",
+          {
+            "key": "cmd+shift+f"
+          }
+        ],
+        [
+          "Archive",
+          "archivebox",
+          {
+            "menu": [
+              "Message;Archive",
+              "Message;Move to Archive Folder"
+            ]
+          }
+        ],
+        [
+          "Read/Unread",
+          "envelope.badge",
+          {
+            "menu": [
+              "Message;Mark as Read",
+              "Message;Mark as Unread",
+              "Message;Mark;As Read",
+              "Message;Mark;As Unread"
+            ]
+          }
+        ],
+        [
+          "Search",
+          "magnifyingglass",
+          {
+            "key": "option+cmd+f"
+          }
+        ],
+        [
+          "Flag",
+          "flag",
+          {
+            "menu": [
+              "Message;Flag",
+              "Message;Flag;Red",
+              "Message;Follow Up;Flag for Follow Up"
+            ]
+          }
+        ],
+        [
+          "Calendar",
+          "calendar",
+          {
+            "btt": 49,
+            "data": {
+              "BTTLaunchPath": "com.apple.iCal"
+            }
+          }
+        ],
+        [
+          "Refresh",
+          "arrow.clockwise",
+          {
+            "key": "cmd+shift+n"
+          }
+        ]
+      ]
+    },
+    "com.microsoft.Excel": {
+      "name": "Excel",
+      "icon": "tablecells",
+      "accent": "122, 225, 163, 255",
+      "buttons": [
+        [
+          "Bold",
+          "bold",
+          {
+            "key": "cmd+b"
+          }
+        ],
+        [
+          "Italic",
+          "italic",
+          {
+            "key": "cmd+i"
+          }
+        ],
+        [
+          "Format Cells",
+          "slider.horizontal.3",
+          {
+            "key": "cmd+1"
+          }
+        ],
+        [
+          "Function",
+          "function",
+          {
+            "menu": [
+              "Insert;Function…",
+              "Insert;Function...",
+              "Insert;Function"
+            ]
+          }
+        ],
+        [
+          "AutoSum",
+          "sum",
+          {
+            "key": "cmd+shift+t"
+          }
+        ],
+        [
+          "Filters",
+          "line.3.horizontal.decrease.circle",
+          {
+            "key": "cmd+shift+f"
+          }
+        ],
+        [
+          "Find",
+          "magnifyingglass",
+          {
+            "key": "cmd+f"
+          }
+        ],
+        [
+          "Freeze Panes",
+          "snowflake",
+          {
+            "menu": [
+              "View;Freeze Panes",
+              "Window;Freeze Panes"
+            ]
+          }
+        ],
+        [
+          "Insert Row",
+          "plus.rectangle",
+          {
+            "menu": [
+              "Insert;Rows",
+              "Insert;Sheet Rows"
+            ]
+          }
+        ],
+        [
+          "Previous",
+          "chevron.left",
+          {
+            "key": "option+left"
+          }
+        ],
+        [
+          "Next",
+          "chevron.right",
+          {
+            "key": "option+right"
+          }
+        ]
+      ],
+      "template": true
+    },
+    "com.microsoft.Word": {
+      "name": "Word",
+      "icon": "doc.text",
+      "accent": "132, 197, 255, 255",
+      "buttons": [
+        [
+          "Bold",
+          "bold",
+          {
+            "key": "cmd+b"
+          }
+        ],
+        [
+          "Italic",
+          "italic",
+          {
+            "key": "cmd+i"
+          }
+        ],
+        [
+          "Underline",
+          "underline",
+          {
+            "key": "cmd+u"
+          }
+        ],
+        [
+          "Heading 1",
+          "textformat.size.larger",
+          {
+            "key": "cmd+option+1"
+          }
+        ],
+        [
+          "Heading 2",
+          "textformat.size",
+          {
+            "key": "cmd+option+2"
+          }
+        ],
+        [
+          "Bullets",
+          "list.bullet",
+          {
+            "key": "cmd+shift+l"
+          }
+        ],
+        [
+          "Numbering",
+          "list.number",
+          {
+            "menu": [
+              "Format;Bullets and Numbering…",
+              "Format;Bullets and Numbering..."
+            ]
+          }
+        ],
+        [
+          "Insert Link",
+          "link",
+          {
+            "key": "cmd+k"
+          }
+        ],
+        [
+          "Replace",
+          "text.magnifyingglass",
+          {
+            "key": "ctrl+h"
+          }
+        ],
+        [
+          "Word Count",
+          "number",
+          {
+            "menu": [
+              "Tools;Word Count…",
+              "Tools;Word Count"
+            ]
+          }
+        ],
+        [
+          "Export PDF",
+          "doc.badge.arrow.up",
+          {
+            "menu": [
+              "File;Export as PDF…",
+              "File;Export as PDF..."
+            ]
+          }
+        ]
+      ],
+      "template": true
+    },
+    "com.apple.Preview": {
+      "name": "Preview",
+      "icon": "photo",
+      "accent": "132, 197, 255, 255",
+      "buttons": [
+        [
+          "Zoom In",
+          "plus.magnifyingglass",
+          {
+            "menu": [
+              "View;Zoom In"
+            ]
+          }
+        ],
+        [
+          "Zoom Out",
+          "minus.magnifyingglass",
+          {
+            "menu": [
+              "View;Zoom Out"
+            ]
+          }
+        ],
+        [
+          "Actual Size",
+          "1.magnifyingglass",
+          {
+            "menu": [
+              "View;Actual Size"
+            ]
+          }
+        ],
+        [
+          "Fit Window",
+          "arrow.up.left.and.arrow.down.right",
+          {
+            "menu": [
+              "View;Zoom to Fit",
+              "View;Fit to Window"
+            ]
+          }
+        ],
+        [
+          "Previous Page",
+          "chevron.left",
+          {
+            "menu": [
+              "Go;Previous Page",
+              "Go;Previous"
+            ]
+          }
+        ],
+        [
+          "Next Page",
+          "chevron.right",
+          {
+            "menu": [
+              "Go;Next Page",
+              "Go;Next"
+            ]
+          }
+        ],
+        [
+          "Rotate Left",
+          "rotate.left",
+          {
+            "key": "cmd+l"
+          }
+        ],
+        [
+          "Rotate Right",
+          "rotate.right",
+          {
+            "key": "cmd+r"
+          }
+        ],
+        [
+          "Markup",
+          "pencil.tip",
+          {
+            "menu": [
+              "View;Show Markup Toolbar",
+              "View;Hide Markup Toolbar"
+            ]
+          }
+        ],
+        [
+          "Search",
+          "magnifyingglass",
+          {
+            "key": "cmd+f"
+          }
+        ],
+        [
+          "Thumbnails",
+          "rectangle.grid.1x2",
+          {
+            "menu": [
+              "View;Thumbnails"
+            ]
+          }
+        ]
+      ]
+    },
+    "com.apple.Music": {
+      "name": "Music",
+      "icon": "music.note",
+      "accent": "247, 147, 165, 255",
+      "buttons": [
+        [
+          "Previous",
+          "backward.end.fill",
+          {
+            "menu": [
+              "Controls;Previous",
+              "Controls;Previous Track",
+              "Controls;Previous Song"
+            ]
+          }
+        ],
+        [
+          "Play/Pause",
+          "playpause",
+          {
+            "variants": [
+              {
+                "label": "Pause",
+                "icon": "pause.fill",
+                "menu": [
+                  "Controls;Pause"
+                ],
+                "active": true
+              },
+              {
+                "label": "Play",
+                "icon": "play.fill",
+                "menu": [
+                  "Controls;Play"
+                ],
+                "active": false
+              }
+            ],
+            "fallback": {
+              "menu": [
+                "Controls;Play/Pause",
+                "Controls;Play or Pause"
+              ]
+            }
+          }
+        ],
+        [
+          "Next",
+          "forward.end.fill",
+          {
+            "menu": [
+              "Controls;Next",
+              "Controls;Next Track",
+              "Controls;Next Song"
+            ]
+          }
+        ],
+        [
+          "Back 10s",
+          "gobackward.10",
+          {
+            "menu": [
+              "Controls;Skip Backward 10 Seconds",
+              "Controls;Short Backward Jump"
+            ]
+          }
+        ],
+        [
+          "Ahead 10s",
+          "goforward.10",
+          {
+            "menu": [
+              "Controls;Skip Forward 10 Seconds",
+              "Controls;Short Forward Jump"
+            ]
+          }
+        ],
+        [
+          "Shuffle",
+          "shuffle",
+          {
+            "menu": [
+              "Controls;Shuffle",
+              "Controls;Shuffle;On"
+            ]
+          }
+        ],
+        [
+          "Repeat",
+          "repeat",
+          {
+            "menu": [
+              "Controls;Repeat",
+              "Controls;Repeat;All"
+            ]
+          }
+        ],
+        [
+          "Mute",
+          "speaker.slash",
+          {
+            "menu": [
+              "Audio;Mute",
+              "Controls;Mute"
+            ]
+          }
+        ],
+        [
+          "Speed",
+          "speedometer",
+          {
+            "menu": [
+              "Controls;Playback Speed;Faster",
+              "Controls;Faster"
+            ]
+          }
+        ]
+      ]
+    },
+    "com.spotify.client": {
+      "name": "Spotify",
+      "icon": "music.note",
+      "accent": "122, 225, 163, 255",
+      "buttons": [
+        [
+          "Previous",
+          "backward.end.fill",
+          {
+            "menu": [
+              "Playback;Previous",
+              "Playback;Previous Track",
+              "Playback;Previous Song"
+            ]
+          }
+        ],
+        [
+          "Play/Pause",
+          "playpause",
+          {
+            "variants": [
+              {
+                "label": "Pause",
+                "icon": "pause.fill",
+                "menu": [
+                  "Playback;Pause"
+                ],
+                "active": true
+              },
+              {
+                "label": "Play",
+                "icon": "play.fill",
+                "menu": [
+                  "Playback;Play"
+                ],
+                "active": false
+              }
+            ],
+            "fallback": {
+              "menu": [
+                "Playback;Play/Pause",
+                "Playback;Play or Pause"
+              ]
+            }
+          }
+        ],
+        [
+          "Next",
+          "forward.end.fill",
+          {
+            "menu": [
+              "Playback;Next",
+              "Playback;Next Track",
+              "Playback;Next Song"
+            ]
+          }
+        ],
+        [
+          "Back 10s",
+          "gobackward.10",
+          {
+            "menu": [
+              "Playback;Skip Backward 10 Seconds",
+              "Playback;Short Backward Jump"
+            ]
+          }
+        ],
+        [
+          "Ahead 10s",
+          "goforward.10",
+          {
+            "menu": [
+              "Playback;Skip Forward 10 Seconds",
+              "Playback;Short Forward Jump"
+            ]
+          }
+        ],
+        [
+          "Shuffle",
+          "shuffle",
+          {
+            "menu": [
+              "Playback;Shuffle",
+              "Playback;Shuffle;On"
+            ]
+          }
+        ],
+        [
+          "Repeat",
+          "repeat",
+          {
+            "menu": [
+              "Playback;Repeat",
+              "Playback;Repeat;All"
+            ]
+          }
+        ],
+        [
+          "Mute",
+          "speaker.slash",
+          {
+            "menu": [
+              "Audio;Mute",
+              "Playback;Mute"
+            ]
+          }
+        ],
+        [
+          "Speed",
+          "speedometer",
+          {
+            "menu": [
+              "Playback;Playback Speed;Faster",
+              "Playback;Faster"
+            ]
+          }
+        ]
+      ],
+      "template": true
+    },
+    "org.videolan.vlc": {
+      "name": "VLC",
+      "icon": "play.rectangle",
+      "accent": "255, 170, 120, 255",
+      "buttons": [
+        [
+          "Previous",
+          "backward.end.fill",
+          {
+            "menu": [
+              "Playback;Previous",
+              "Playback;Previous Track",
+              "Playback;Previous Song"
+            ]
+          }
+        ],
+        [
+          "Play/Pause",
+          "playpause",
+          {
+            "variants": [
+              {
+                "label": "Pause",
+                "icon": "pause.fill",
+                "menu": [
+                  "Playback;Pause"
+                ],
+                "active": true
+              },
+              {
+                "label": "Play",
+                "icon": "play.fill",
+                "menu": [
+                  "Playback;Play"
+                ],
+                "active": false
+              }
+            ],
+            "fallback": {
+              "menu": [
+                "Playback;Play/Pause",
+                "Playback;Play or Pause"
+              ]
+            }
+          }
+        ],
+        [
+          "Next",
+          "forward.end.fill",
+          {
+            "menu": [
+              "Playback;Next",
+              "Playback;Next Track",
+              "Playback;Next Song"
+            ]
+          }
+        ],
+        [
+          "Back 10s",
+          "gobackward.10",
+          {
+            "menu": [
+              "Playback;Skip Backward 10 Seconds",
+              "Playback;Short Backward Jump"
+            ]
+          }
+        ],
+        [
+          "Ahead 10s",
+          "goforward.10",
+          {
+            "menu": [
+              "Playback;Skip Forward 10 Seconds",
+              "Playback;Short Forward Jump"
+            ]
+          }
+        ],
+        [
+          "Shuffle",
+          "shuffle",
+          {
+            "menu": [
+              "Playback;Shuffle",
+              "Playback;Shuffle;On"
+            ]
+          }
+        ],
+        [
+          "Repeat",
+          "repeat",
+          {
+            "menu": [
+              "Playback;Repeat",
+              "Playback;Repeat;All"
+            ]
+          }
+        ],
+        [
+          "Mute",
+          "speaker.slash",
+          {
+            "menu": [
+              "Audio;Mute",
+              "Playback;Mute"
+            ]
+          }
+        ],
+        [
+          "Speed",
+          "speedometer",
+          {
+            "menu": [
+              "Playback;Playback Speed;Faster",
+              "Playback;Faster"
+            ]
+          }
+        ]
+      ],
+      "template": true
+    },
+    "com.apple.systempreferences": {
+      "name": "System Settings",
+      "icon": "gearshape",
+      "accent": "191, 206, 228, 255",
+      "buttons": [
+        [
+          "Wi-Fi",
+          "wifi",
+          {
+            "btt": 59,
+            "data": {
+              "BTTOpenURL": "x-apple.systempreferences:com.apple.wifi-settings-extension"
+            }
+          }
+        ],
+        [
+          "Bluetooth",
+          "wave.3.right",
+          {
+            "btt": 59,
+            "data": {
+              "BTTOpenURL": "x-apple.systempreferences:com.apple.BluetoothSettings"
+            }
+          }
+        ],
+        [
+          "Displays",
+          "display",
+          {
+            "btt": 59,
+            "data": {
+              "BTTOpenURL": "x-apple.systempreferences:com.apple.Displays-Settings.extension"
+            }
+          }
+        ],
+        [
+          "Battery",
+          "battery.100percent",
+          {
+            "btt": 59,
+            "data": {
+              "BTTOpenURL": "x-apple.systempreferences:com.apple.Battery-Settings.extension"
+            }
+          }
+        ],
+        [
+          "Sound",
+          "speaker.wave.2",
+          {
+            "btt": 59,
+            "data": {
+              "BTTOpenURL": "x-apple.systempreferences:com.apple.Sound-Settings.extension"
+            }
+          }
+        ],
+        [
+          "Keyboard",
+          "keyboard",
+          {
+            "btt": 59,
+            "data": {
+              "BTTOpenURL": "x-apple.systempreferences:com.apple.Keyboard-Settings.extension"
+            }
+          }
+        ],
+        [
+          "Trackpad",
+          "trackpad",
+          {
+            "btt": 59,
+            "data": {
+              "BTTOpenURL": "x-apple.systempreferences:com.apple.Trackpad-Settings.extension"
+            }
+          }
+        ],
+        [
+          "Storage",
+          "internaldrive",
+          {
+            "btt": 59,
+            "data": {
+              "BTTOpenURL": "x-apple.systempreferences:com.apple.settings.Storage"
+            }
+          }
+        ],
+        [
+          "Privacy",
+          "lock.shield",
+          {
+            "btt": 59,
+            "data": {
+              "BTTOpenURL": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"
+            }
+          }
+        ],
+        [
+          "Updates",
+          "arrow.down.circle",
+          {
+            "btt": 59,
+            "data": {
+              "BTTOpenURL": "x-apple.systempreferences:com.apple.Software-Update-Settings.extension"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  "windowButtons": [
+    [
+      "Left Half",
+      "rectangle.lefthalf.filled",
+      {
+        "btt": 19
+      }
+    ],
+    [
+      "Right Half",
+      "rectangle.righthalf.filled",
+      {
+        "btt": 20
+      }
+    ],
+    [
+      "Top Half",
+      "rectangle.tophalf.filled",
+      {
+        "btt": 96
+      }
+    ],
+    [
+      "Bottom Half",
+      "rectangle.bottomhalf.filled",
+      {
+        "btt": 95
+      }
+    ],
+    [
+      "Top Left",
+      "rectangle.inset.topleft.filled",
+      {
+        "btt": 90
+      }
+    ],
+    [
+      "Top Right",
+      "rectangle.inset.topright.filled",
+      {
+        "btt": 92
+      }
+    ],
+    [
+      "Bottom Left",
+      "rectangle.inset.bottomleft.filled",
+      {
+        "btt": 91
+      }
+    ],
+    [
+      "Bottom Right",
+      "rectangle.inset.bottomright.filled",
+      {
+        "btt": 93
+      }
+    ],
+    [
+      "Maximize",
+      "arrow.up.left.and.arrow.down.right",
+      {
+        "btt": 21
+      }
+    ],
+    [
+      "Restore",
+      "arrow.uturn.backward",
+      {
+        "btt": 84
+      }
+    ],
+    [
+      "Centre",
+      "scope",
+      {
+        "btt": 97
+      }
+    ],
+    [
+      "70/30",
+      "rectangle.split.2x1",
+      {
+        "layout": "left70"
+      }
+    ],
+    [
+      "30/70",
+      "rectangle.split.2x1",
+      {
+        "layout": "right70"
+      }
+    ],
+    [
+      "Next Display",
+      "arrow.right.to.line",
+      {
+        "btt": 47
+      },
+      {
+        "external": true
+      }
+    ],
+    [
+      "Prev Display",
+      "arrow.left.to.line",
+      {
+        "layout": "prevScreen"
+      },
+      {
+        "external": true
+      }
+    ],
+    [
+      "MacBook",
+      "laptopcomputer",
+      {
+        "layout": "builtIn"
+      },
+      {
+        "external": true
+      }
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+#!/bin/bash
+set -eu
+runtime=${0%/*}
+export TBL_RESOURCE_DIR=${runtime%/*}
+export TBL_HOME_DIR=${TBL_RESOURCE_DIR%/Resources/*}
+exec /usr/bin/perl "$runtime/tasks.pl" "$@"

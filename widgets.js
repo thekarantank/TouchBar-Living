@@ -67,14 +67,17 @@ function storageReading(storage) {
     return style(Math.round(storage.free / 1000000000) + " GB", lowIsBad(100 * storage.free / storage.total, 20, 10));
 }
 
+let usingContext = false;
+
 async function isVisible() {
     const group = await get_active_touch_bar_group();
-    return !group && Number(await get_number_variable({variable_name: "BTTTouchBarVisible"})) === 1;
+    usingContext = group === contextGroup;
+    return (!group || group === contextGroup) && Number(await get_number_variable({variable_name: "BTTTouchBarVisible"})) === 1;
 }
 
 async function publish(key, reading) {
     await set_string_variable({variable_name: prefix + key, to: reading});
-    if (key !== "cpu") refresh_widget({uuid: widgetIDs[key]});
+    if (key !== "cpu" && !usingContext) refresh_widget({uuid: widgetIDs[key]});
 }
 
 async function getReading(key) {
@@ -127,7 +130,15 @@ async function poll() {
         state.memoryAt = now;
     }
     if (sample.living) {
-        await set_string_variable({variable_name: prefix+"livingContext", to: JSON.stringify({...sample.living,at:now})});
+        const reading = {...sample.living,at:now};
+        await set_string_variable({variable_name: prefix+"livingContext", to: JSON.stringify(reading)});
+        if (usingContext) {
+            const variable_name = prefix+"contextHeldSamples";
+            let samples=[];
+            try { samples=JSON.parse(await get_string_variable({variable_name}) || "[]"); } catch (_) {}
+            samples.push(reading);
+            await set_string_variable({variable_name,to:JSON.stringify(samples.slice(-60))});
+        }
         if (modes.includes("mounts")) state.contextAt=now;
     }
     if (sample.living || modes.includes("slow")) {

@@ -80,3 +80,8 @@ Keep System Monitor visible when running a Touch Bar preview. It displays briefl
 ## Local state and restoration
 
 `Living Data/state.json` contains versioned pet, aquarium and discovery state. The helper uses atomic writes and falls back to `state.previous.json` when the primary file is unreadable. The first state files are created when data changes. Recent rendered cards and task records are kept in private local folders. There is no installed daemon or shell startup change. The existing metric polling schedule launches the sampler, which collects the extra context within the same invocation. Art is pre-rendered, with short-lived text images generated for status cards.
+
+
+## Contextual App Controls
+
+See [Contextual App Controls](CONTEXTUAL-CONTROLS.md) for the Shift overlay, custom profiles, and rollback.

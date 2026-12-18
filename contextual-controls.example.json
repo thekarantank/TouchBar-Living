@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "modifier": "shift",
+  "side": "both",
+  "delayMs": 250,
+  "suppressWhileTyping": true,
+  "profiles": {
+    "com.example.Editor": {
+      "name": "Editor",
+      "icon": "doc.text",
+      "accent": "132, 197, 255, 255",
+      "buttons": [
+        ["Find", "magnifyingglass", {"key": "cmd+f"}],
+        ["Outline", "list.bullet", {"named": "Editor · Show Outline"}]
+      ]
+    }
+  }
+}

@@ -131,7 +131,7 @@
                 drive:["External drive mounted","210 GB free","drive","blue"], eject:["External drive removed","Example drive","eject","amber"],
                 network:["Wi-Fi connected","Network path","network","blue"], offline:["Network path unavailable","No default route","offline","red"],
                 online:["Network path restored","Ethernet","online","green"], shot:["Screenshot captured","Preview only","shot","green"],
-                download:["Download complete","Example file · 120 MB","download","green"], unlock:["Good evening, Friend","Welcome back","unlock","purple"],
+                download:["Download complete","Example file · 120 MB","download","green"], unlock:["Good evening, Karan","Welcome back","unlock","purple"],
                 display:["External displays","2 connected","display","blue"],
             };
             const sample=samples[data.item];
@@ -219,9 +219,11 @@
             if (!row || !/^[a-z0-9-]{8,60}$/.test(row.id) || !catalog.tasks.includes(row.kind)
                 || !enabled("integrations",row.kind) || !Number.isFinite(row.at)) continue;
             const age=now-row.at;
+            const duringHold=runtime.hold && row.at>=runtime.hold.from-1500 && row.at<=runtime.hold.to+2500 &&
+                now-runtime.hold.to<=30000 && now-row.at<120000;
             if (row.status==="active" && age>=-5000 && age<30000) {
                 active.push(row);
-            } else if (age>=0 && age<15000 && !runtime.seenTasks[row.id] && ["success","failure","cancel"].includes(row.status)) {
+            } else if (age>=0 && (age<15000 || duringHold) && !runtime.seenTasks[row.id] && ["success","failure","cancel"].includes(row.status)) {
                 runtime.seenTasks[row.id]=now;
                 const download=row.kind==="download" && row.status==="success";
                 const detail=download?short(row.detail || row.title):row.status==="failure"?"Exit "+clamp(row.exit,1,255,1):short(row.detail);
@@ -257,14 +259,29 @@
             runtime.screenLocked=false;
         }
         try {
-            const input=JSON.parse(await get_string_variable(variable("livingContext")) || "{}");
-            if (input.at && input.at!==runtime.hardwareAt) {
-                if (now-(runtime.hardwareAt || now)>45000) {
+            const hold=JSON.parse(await get_string_variable({variable_name:"TouchBarLiving.Context.resume"}) || "null");
+            let inputs=[];
+            if (hold?.to && hold.to!==runtime.hold?.to) {
+                const previous=runtime.hold?.total || 0;
+                const delta=Math.min(hold.total-previous,hold.to-hold.from);
+                if (delta>0 && runtime.boot<=hold.from) {
+                    if (runtime.current) runtime.current.started+=delta;
+                    for (const event of runtime.queue) event.queued+=delta;
+                }
+                runtime.hold=hold;
+                const key=variable("contextHeldSamples");
+                inputs=JSON.parse(await get_string_variable(key) || "[]");
+                await set_string_variable({...key,to:"[]"});
+            }
+            inputs.push(JSON.parse(await get_string_variable(variable("livingContext")) || "{}"));
+            for (const input of inputs) {
+                if (!(input.at>0) || input.at<=(runtime.hardwareAt || 0)) continue;
+                if (input.at-(runtime.hardwareAt || input.at)>45000) {
                     runtime.hardware={};
                     runtime.routeCandidate=null;
                 }
                 runtime.hardwareAt=input.at;
-                hardwareEvents(input,now);
+                if (now-input.at<25000) hardwareEvents(input,now);
                 updateTasks(input.tasks,now);
                 preview(input.preview,now);
             }

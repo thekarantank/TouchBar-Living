@@ -9,3 +9,12 @@ Pixel Cat/
 ids.json
 sample-living
 .swift-cache/
+
+# Local contextual preferences and extracted application icons.
+contextual-controls.json
+Context Icons/
+__pycache__/
+
+# Release builds and local installation tests.
+dist/
+*.manifest.json

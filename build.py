@@ -3,12 +3,15 @@ import shlex
 import argparse
 import uuid
 from pathlib import Path
+from contextual_build import CONTEXT_GROUP, controls, uid
 
 stage = Path(__file__).parent
 destination = Path.home() / 'Documents/BetterTouchTool Dashboard'
 parser = argparse.ArgumentParser()
 parser.add_argument('--scene-duration-ms', type=int, default=600_000)
+parser.add_argument('--destination', type=Path, default=destination)
 args = parser.parse_args()
+destination = args.destination.expanduser().resolve()
 assert args.scene_duration_ms >= 600
 scenes = json.loads((stage / 'scenes.json').read_text())
 namespace = uuid.UUID('C8777681-76DA-4A88-9AA0-24B03A6FFB52')
@@ -23,6 +26,7 @@ widgets_source = (stage / 'widgets.js').read_text()
 widgets_source = (
     f'const widgetIDs = {json.dumps(widget_ids)};\n'
     f'const binary = {json.dumps(shlex.quote(str(destination / "sample-living")))};\n'
+    f'const contextGroup = {json.dumps(CONTEXT_GROUP)};\n'
     + widgets_source
 )
 
@@ -148,11 +152,13 @@ picker_timer_source = '''async function bttScenePickerTimer() {
     if (group !== "Touch Bar Scene Picker" && group !== %GROUP_ID%) return "";
     const key = {variable_name: "LocalTouchBarMonitor.scenePickerOpening"};
     const state = globalThis.bttPickerClock ??= {start: 0};
+    const paused = Number(await get_string_variable({variable_name:"TouchBarLiving.Context.paused"})) || 0;
+    const now = Date.now()-paused;
     if (Number(await get_number_variable(key)) === 1 || state.start === 0) {
-        state.start = Date.now();
+        state.start = now;
         await set_number_variable({...key, to: 0});
     }
-    if (Date.now() - state.start >= 15000) {
+    if (now - state.start >= 15000) {
         state.start = 0;
         await set_number_variable({variable_name: "LocalTouchBarMonitor.sceneCommand", to: 98});
         trigger_action({json: JSON.stringify({BTTPredefinedActionType: 191}), wait_for_reply: false});
@@ -218,8 +224,12 @@ def hidden_group(key, name, entries):
     source = '''async function %CLOCK%() {
         const active = await get_active_touch_bar_group();
         const entry = globalThis.%CLOCK%State ??= {start:0};
-        if (active !== %NAME% && active !== %ID%) { entry.start = 0; return ""; }
-        const now = Date.now();
+        if (active !== %NAME% && active !== %ID%) {
+            if (active !== "Touch Bar Context Controls") entry.start = 0;
+            return "";
+        }
+        const pause = Number(await get_string_variable({variable_name:"TouchBarLiving.Context.paused"})) || 0;
+        const now = Date.now()-pause;
         const flag = {variable_name:"LocalTouchBarMonitor.livingMenuOpen"};
         if (!entry.start || Number(await get_number_variable(flag)) === 1) {
             entry.start = now;
@@ -306,3 +316,13 @@ preset = {
                                                    pin=identifier('scene-pin'), back=identifier('picker-back'),
                                                    random=identifier('picker-random'),
                                                    choices={row[0]: identifier('picker-' + row[0]) for row in scenes})))
+
+# The contextual overlay is an independently disableable companion preset with no visible root items.
+context_preset = {
+    'BTTPresetName': 'Touch Bar Context Controls',
+    'BTTPresetUUID': uid('prototype'),
+    'BTTPresetContent': [{'BTTAppBundleIdentifier': 'BT.G', 'BTTAppName': 'Global',
+                          'BTTTriggers': controls(destination, poll_source=widgets_source)}],
+    'BTTPresetSnapAreas': [],
+}
+(stage / 'Touch Bar Context Controls.bttpreset').write_text(json.dumps(context_preset, ensure_ascii=False, indent=2) + '\n')
